@@ -270,7 +270,7 @@ strengths**, coordinating across squads and a shared API contract.
 
 <sub>It started as Enzo, Rafael, Pedro Tessaro and João Vitor; later Enzo and Pedro Tessaro moved to the frontend, and Carolina and Dayô joined — so all six contributed to the backend across the project.</sub>
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="16%">
       <a href="https://github.com/carolssun"><img src="https://github.com/carolssun.png" width="80" alt="Carolina Sun"/></a>
@@ -315,7 +315,7 @@ strengths**, coordinating across squads and a shared API contract.
 
 <sub>Once the backend was running, much of the team — including the backend developers listed above — moved to the frontend. It was split into <b>three platform squads</b> (iOS, macOS and tvOS), dividing the whole team almost evenly across the surfaces.</sub>
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="16%">
       <a href="https://github.com/AndreContarelli"><img src="https://github.com/AndreContarelli.png" width="80" alt="André Contarelli"/></a>
@@ -460,7 +460,7 @@ strengths**, coordinating across squads and a shared API contract.
 
 **🎨 Design squad**
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="16%">
       <a href="https://github.com/Alana-Abdias"><img src="https://github.com/Alana-Abdias.png" width="80" alt="Alana Abdias"/></a>
