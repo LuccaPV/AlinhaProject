@@ -28,6 +28,7 @@ Students join a mentorship queue from their **iPhone**, mentors manage sessions 
 - [The Team & Process](#-the-team--process)
 - [Architecture](#-architecture)
 - [Platforms](#-platforms)
+- [Screenshots](#-screenshots)
 - [Tech Stack](#-tech-stack)
 - [Backend API](#-backend-api)
 - [Repository Layout](#-repository-layout)
@@ -102,6 +103,40 @@ A single Vapor backend exposes a REST API consumed by every platform client:
 | **macOS** | Mentors & admins manage the queue, members and appointments |
 | **tvOS** | Big-screen live queue — shows available mentors and the called student |
 | **Backend** | Vapor REST API: users, roles and appointments, backed by PostgreSQL |
+
+---
+
+## 📱 Screenshots
+
+### 📲 iOS — student
+
+<div align="center">
+
+| Login | Sign-up | Queue | Profile |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/ios/login.png" width="200"/> | <img src="docs/screenshots/ios/signup.png" width="200"/> | <img src="docs/screenshots/ios/queue.png" width="200"/> | <img src="docs/screenshots/ios/profile.png" width="200"/> |
+
+</div>
+
+### 💻 macOS — mentor & admin
+
+<div align="center">
+
+| Question queue | Team members | Profile |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/macos/queue.png" width="280"/> | <img src="docs/screenshots/macos/team.png" width="280"/> | <img src="docs/screenshots/macos/profile.png" width="280"/> |
+
+</div>
+
+### 📺 tvOS — live queue
+
+<div align="center">
+
+| Live queue (next & available mentors) | Empty state |
+|:---:|:---:|
+| <img src="docs/screenshots/tvos/live-queue.png" width="380"/> | <img src="docs/screenshots/tvos/empty-state.png" width="380"/> |
+
+</div>
 
 ---
 
@@ -327,9 +362,9 @@ organization** — coordinating across squads and shared API contracts.
       <a href="https://github.com/Pepeu31"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
     </td>
     <td align="center" width="16%">
-      <a href="https://github.com/setenegro"><img src="https://github.com/setenegro.png" width="80" alt="setenegro"/></a>
-      <br/><sub><b>setenegro</b></sub><br/>
-      <a href="https://github.com/setenegro"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://github.com/devmiqsaldh"><img src="https://github.com/devmiqsaldh.png" width="80" alt="Miqueias"/></a>
+      <br/><sub><b>Miqueias</b></sub><br/>
+      <a href="https://github.com/devmiqsaldh"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/TamiresMendesS"><img src="https://github.com/TamiresMendesS.png" width="80" alt="Tamires Mendes"/></a>
@@ -350,11 +385,80 @@ organization** — coordinating across squads and shared API contracts.
       <a href="https://www.linkedin.com/in/yasmin-mendes-629a29267/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://github.com/Anshushu000"><img src="https://github.com/Anshushu000.png" width="80" alt="Anshushu000"/></a>
+      <br/><sub><b>Anshushu000</b></sub><br/>
+      <a href="https://github.com/Anshushu000"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/cparolin"><img src="https://github.com/cparolin.png" width="80" alt="cparolin"/></a>
+      <br/><sub><b>cparolin</b></sub><br/>
+      <a href="https://github.com/cparolin"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/EmanuelaCaetano"><img src="https://github.com/EmanuelaCaetano.png" width="80" alt="Emanuela Caetano"/></a>
+      <br/><sub><b>Emanuela Caetano</b></sub><br/>
+      <a href="https://github.com/EmanuelaCaetano"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/7uigi"><img src="https://github.com/7uigi.png" width="80" alt="Gustavo Pinotti"/></a>
+      <br/><sub><b>Gustavo Pinotti</b></sub><br/>
+      <a href="https://github.com/7uigi"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/gustavo-pinotti-a2800435a/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/Thaiscangucu"><img src="https://github.com/Thaiscangucu.png" width="80" alt="Thais Canguçu"/></a>
+      <br/><sub><b>Thais Canguçu</b></sub><br/>
+      <a href="https://github.com/Thaiscangucu"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/thaiscangucu/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+  </tr>
+</table>
+
+**🎨 Design squad**
+
+<table>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://github.com/Alana-Abdias"><img src="https://github.com/Alana-Abdias.png" width="80" alt="Alana Abdias"/></a>
+      <br/><sub><b>Alana Abdias</b></sub><br/>
+      <a href="https://github.com/Alana-Abdias"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/alana-abdias-de-oliveira-macedo-585b11359/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/Ana-Carolina-Evangelista"><img src="https://github.com/Ana-Carolina-Evangelista.png" width="80" alt="Ana Carolina Evangelista"/></a>
+      <br/><sub><b>Ana Carolina Evangelista</b></sub><br/>
+      <a href="https://github.com/Ana-Carolina-Evangelista"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/camilatoniato"><img src="https://github.com/camilatoniato.png" width="80" alt="Camila Toniato"/></a>
+      <br/><sub><b>Camila Toniato</b></sub><br/>
+      <a href="https://github.com/camilatoniato"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/camila-ruiz-toniato-91a926301/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/gsgonca"><img src="https://github.com/gsgonca.png" width="80" alt="Gabriel Gonçalves"/></a>
+      <br/><sub><b>Gabriel Gonçalves</b></sub><br/>
+      <a href="https://github.com/gsgonca"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/gabriel-s-gon%C3%A7alves/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/matheusmotta16"><img src="https://github.com/matheusmotta16.png" width="80" alt="Matheus Motta"/></a>
+      <br/><sub><b>Matheus Motta</b></sub><br/>
+      <a href="https://github.com/matheusmotta16"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/mathicastanha"><img src="https://github.com/mathicastanha.png" width="80" alt="Mathi Castanha"/></a>
+      <br/><sub><b>Mathi Castanha</b></sub><br/>
+      <a href="https://github.com/mathicastanha"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+  </tr>
 </table>
 
 </div>
 
-<sub>Part of a ~30-person team (6 designers · 26 developers) at the Apple Developer Academy. More names & links coming soon.</sub>
+<sub>A ~30-person team — <b>6 designers</b> and <b>26 developers</b> — at the Apple Developer Academy. Some names & LinkedIn links coming soon.</sub>
 
 ---
 
