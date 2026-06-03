@@ -203,6 +203,35 @@ cd backend
 docker-compose up --build      # Vapor API + PostgreSQL
 ```
 
+#### Environment variables
+
+Secrets are read from the environment — **nothing is hardcoded**.
+
+| Variable | Required | Description |
+|---|:---:|---|
+| `DATABASE_HOST` / `DATABASE_PORT` | ⚪ | Postgres host/port (defaults to `localhost` / `5432`) |
+| `DATABASE_USERNAME` / `DATABASE_PASSWORD` / `DATABASE_NAME` | ⚪ | Postgres credentials (dev defaults in `docker-compose.yml`) |
+| `APNS_PRIVATE_KEY` | 🔔 | Contents of your APNs Auth Key `.p8` (only to enable push) |
+| `APNS_KEY_ID` | 🔔 | 10-char Key ID of that key |
+| `APNS_TEAM_ID` | 🔔 | Your 10-char Apple Team ID |
+
+> Push notifications are **optional** — if the `APNS_*` variables aren't set, the app
+> simply runs with APNS disabled.
+
+**Generating an APNs Auth Key** (only if you want push):
+
+1. Go to [Apple Developer → Certificates, Identifiers & Profiles → **Keys**](https://developer.apple.com/account/resources/authkeys/list).
+2. **Create a Key**, enable **Apple Push Notifications service (APNs)**, register and **download the `.p8`** (you can only download it once).
+3. Note the **Key ID** (shown on the key) and your **Team ID** (Membership page).
+4. Export them before running — e.g.:
+   ```bash
+   export APNS_KEY_ID="XXXXXXXXXX"
+   export APNS_TEAM_ID="YYYYYYYYYY"
+   export APNS_PRIVATE_KEY="$(cat AuthKey_XXXXXXXXXX.p8)"
+   ```
+   or add them under the app service's `environment:` in `docker-compose.yml`.
+   **Never commit the `.p8` or these values.**
+
 **Frontend** — open in Xcode and run the iOS / macOS / tvOS targets:
 
 ```bash
