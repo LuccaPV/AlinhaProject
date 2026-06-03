@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/icon.jpg" width="130" alt="Alinha app icon" style="border-radius: 28px;"/>
+
 # Alinha
 
 ### A full-stack mentorship queue system, built by a ~30-person team. 🗓️
@@ -191,7 +193,7 @@ organization** — coordinating across squads and shared API contracts.
 
 <div align="center">
 
-The **backend squad** behind Alinha:
+**🔧 Backend squad**
 
 <table>
   <tr>
@@ -236,9 +238,123 @@ The **backend squad** behind Alinha:
   </tr>
 </table>
 
+**🎨 Frontend squad**
+
+<sub>Enzo, Pedro Tessaro, Dayô and Carolina also contributed here, at different moments of the project.</sub>
+
+<table>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://github.com/AndreContarelli"><img src="https://github.com/AndreContarelli.png" width="80" alt="André Contarelli"/></a>
+      <br/><sub><b>André Contarelli</b></sub><br/>
+      <a href="https://github.com/AndreContarelli"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/carolssun"><img src="https://github.com/carolssun.png" width="80" alt="Carolina Sun"/></a>
+      <br/><sub><b>Carolina Sun</b></sub><br/>
+      <a href="https://github.com/carolssun"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/carolina-sun/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/dayoleal"><img src="https://github.com/dayoleal.png" width="80" alt="Dayô Araújo"/></a>
+      <br/><sub><b>Dayô Araújo</b></sub><br/>
+      <a href="https://github.com/dayoleal"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/dayo-araujo/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/EnzoFerroni"><img src="https://github.com/EnzoFerroni.png" width="80" alt="Enzo Ferroni"/></a>
+      <br/><sub><b>Enzo Ferroni</b></sub><br/>
+      <a href="https://github.com/EnzoFerroni"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/enzoferroni/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/LosadaT"><img src="https://github.com/LosadaT.png" width="80" alt="Francisco Losada"/></a>
+      <br/><sub><b>Francisco Losada</b></sub><br/>
+      <a href="https://github.com/LosadaT"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/francisco-losada-totaro/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/hissapinto"><img src="https://github.com/hissapinto.png" width="80" alt="hissapinto"/></a>
+      <br/><sub><b>hissapinto</b></sub><br/>
+      <a href="https://github.com/hissapinto"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://github.com/JoaoPioltini"><img src="https://github.com/JoaoPioltini.png" width="80" alt="João Pioltini"/></a>
+      <br/><sub><b>João Pioltini</b></sub><br/>
+      <a href="https://github.com/JoaoPioltini"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/J040VRM"><img src="https://github.com/J040VRM.png" width="80" alt="João Vitor Miranda"/></a>
+      <br/><sub><b>João Vitor Miranda</b></sub><br/>
+      <a href="https://github.com/J040VRM"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-rocha-miranda-/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/JonasFNMelo"><img src="https://github.com/JonasFNMelo.png" width="80" alt="Jonas Melo"/></a>
+      <br/><sub><b>Jonas Melo</b></sub><br/>
+      <a href="https://github.com/JonasFNMelo"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/Kleber-gadelha"><img src="https://github.com/Kleber-gadelha.png" width="80" alt="Kleber Gadelha"/></a>
+      <br/><sub><b>Kleber Gadelha</b></sub><br/>
+      <a href="https://github.com/Kleber-gadelha"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/kleber-gadelha-917a6228b/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/LeonardoCruz7"><img src="https://github.com/LeonardoCruz7.png" width="80" alt="Leonardo Cruz"/></a>
+      <br/><sub><b>Leonardo Cruz</b></sub><br/>
+      <a href="https://github.com/LeonardoCruz7"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/LuccaPV"><img src="https://github.com/LuccaPV.png" width="80" alt="Lucca Pivoto"/></a>
+      <br/><sub><b>Lucca Pivoto</b></sub><br/>
+      <a href="https://github.com/LuccaPV"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/luccapivoto/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://github.com/PedroTessaro"><img src="https://github.com/PedroTessaro.png" width="80" alt="Pedro Tessaro"/></a>
+      <br/><sub><b>Pedro Tessaro</b></sub><br/>
+      <a href="https://github.com/PedroTessaro"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/pedrotessaro/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/Pepeu31"><img src="https://github.com/Pepeu31.png" width="80" alt="Pepeu31"/></a>
+      <br/><sub><b>Pepeu31</b></sub><br/>
+      <a href="https://github.com/Pepeu31"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/setenegro"><img src="https://github.com/setenegro.png" width="80" alt="setenegro"/></a>
+      <br/><sub><b>setenegro</b></sub><br/>
+      <a href="https://github.com/setenegro"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/TamiresMendesS"><img src="https://github.com/TamiresMendesS.png" width="80" alt="Tamires Mendes"/></a>
+      <br/><sub><b>Tamires Mendes</b></sub><br/>
+      <a href="https://github.com/TamiresMendesS"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/tamires-mendes-6006792b7/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/hyauss"><img src="https://github.com/hyauss.png" width="80" alt="Vinicius Marques"/></a>
+      <br/><sub><b>Vinicius Marques</b></sub><br/>
+      <a href="https://github.com/hyauss"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/vinicius-marques-966918274/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/YasminMSouza"><img src="https://github.com/YasminMSouza.png" width="80" alt="Yasmin Mendes"/></a>
+      <br/><sub><b>Yasmin Mendes</b></sub><br/>
+      <a href="https://github.com/YasminMSouza"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/yasmin-mendes-629a29267/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
+    </td>
+  </tr>
+</table>
+
 </div>
 
-<sub>Part of a ~30-person team (6 designers · 26 developers) at the Apple Developer Academy.</sub>
+<sub>Part of a ~30-person team (6 designers · 26 developers) at the Apple Developer Academy. More names & links coming soon.</sub>
 
 ---
 
