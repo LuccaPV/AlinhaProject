@@ -63,6 +63,10 @@ collaboration** behind it.
   Frontend** teams, plus a **Design** team.
 - Frontend work was **split by platform** (iOS, macOS, tvOS), each squad owning its
   own surface while sharing the same API contract.
+- People **rotated between tasks and squads** based on affinity and strengths — e.g.
+  the backend lineup shifted (Enzo and Pedro Tessaro moved to the frontend; Carolina
+  and Dayô joined the backend), and the backend itself only came online after most
+  screens were already built.
 - Run with **agile methodology** — sprints, ceremonies and continuous cross-team
   integration.
 - The biggest challenge (and the biggest learning) was **organization and
@@ -210,18 +214,22 @@ open Front/Front.xcodeproj      # build & run with ⌘R
 
 ## 🙋 My Role
 
-My work on Alinha evolved across the project, moving between squads:
+My work on Alinha moved across squads as the project evolved:
 
-1. **Backend squad (start).** I focused mainly on the **Docker setup** — the
-   `Dockerfile` and `docker-compose` orchestrating the Vapor app with PostgreSQL —
-   and on building the **REST routes** (users & appointments endpoints with Fluent).
-2. **Frontend — macOS.** I then moved over to help the frontend team, building some
-   of the **macOS screens**.
-3. **Integration.** Finally, I worked on **wiring the frontend to the backend**,
-   integrating the API routes into the client.
+1. **Backend (start).** The initial backend team was **Enzo, Rafael, Pedro Tessaro
+   and João Vitor**. I focused mainly on the **Docker setup** — the `Dockerfile` and
+   `docker-compose` orchestrating the Vapor app with PostgreSQL — and on building the
+   **REST routes** (users & appointments endpoints with Fluent).
+2. **Frontend — macOS, then iOS.** When Enzo and Pedro Tessaro moved to the frontend
+   (and Carolina and Dayô joined the backend), I started on the **macOS** screens;
+   once those were done I jumped in to help on **iOS**.
+3. **Backend integration.** Finally I joined the frontend team responsible for
+   **integrating the clients with the backend** — which only came online after almost
+   all the screens were already built.
 
 More than the code itself, it was a deep dive into **working inside a large agile
-organization** — coordinating across squads and shared API contracts.
+organization**, where people **rotated between tasks based on their affinity and
+strengths**, coordinating across squads and a shared API contract.
 
 ---
 
@@ -230,6 +238,8 @@ organization** — coordinating across squads and shared API contracts.
 <div align="center">
 
 **🔧 Backend squad**
+
+<sub>It started as Enzo, Rafael, Pedro Tessaro and João Vitor; later Enzo and Pedro Tessaro moved to the frontend, and Carolina and Dayô joined — so all six contributed to the backend across the project.</sub>
 
 <table>
   <tr>
