@@ -26,7 +26,8 @@ Students join a mentorship queue from their **iPhone**, mentors manage sessions 
 - [Platforms](#-platforms)
 - [Tech Stack](#-tech-stack)
 - [Backend API](#-backend-api)
-- [Repositories](#-repositories)
+- [Repository Layout](#-repository-layout)
+- [Getting Started](#-getting-started)
 - [My Role](#-my-role)
 - [Backend Team](#-backend-team)
 - [License](#-license)
@@ -122,25 +123,65 @@ the [backend repository](https://github.com/EnzoFerroni/Alinha_Backend).
 
 ---
 
-## 📦 Repositories
+## 📦 Repository Layout
 
-| Repo | Description |
-|---|---|
-| [**Alinha_Backend**](https://github.com/EnzoFerroni/Alinha_Backend) | Vapor REST API — users, appointments, roles, full route docs |
-| **alinha (frontend)** | Multiplatform SwiftUI client (private — Apple Developer Academy repo) |
+This repository consolidates **both sides** of the project:
 
-> The frontend repository is private (Academy-owned), so this repo documents the
-> project and links to the backend.
+```
+Alinha-Project/
+├── backend/    # Vapor REST API — Swift · Fluent · PostgreSQL · Docker
+│   ├── Sources/Challenge7_Backend/
+│   │   ├── Controllers/   # UserController, AppointmentController
+│   │   ├── Models/ · DTOs/ · Migrations/ · Middlewares/ · Enum/
+│   ├── Dockerfile · docker-compose.yml
+│   └── Package.swift
+└── frontend/   # Multiplatform SwiftUI client
+    └── Front/
+        ├── Front/        # iOS app (queue, profile, login, sign-up)
+        ├── MacOsFront/   # macOS app (queue, members, profile, auth)
+        ├── tvOSFront/    # tvOS app (live queue, available mentors)
+        ├── Models/ · ViewModels/
+        └── Front.xcodeproj
+```
+
+**Source repositories** (full git history & all contributors):
+[Alinha_Backend](https://github.com/EnzoFerroni/Alinha_Backend) · `alinha` frontend
+(private — Apple Developer Academy repo).
+
+---
+
+## 🚀 Getting Started
+
+**Backend** — run the API + database with Docker:
+
+```bash
+cd backend
+docker-compose up --build      # Vapor API + PostgreSQL
+```
+
+**Frontend** — open in Xcode and run the iOS / macOS / tvOS targets:
+
+```bash
+cd frontend
+open Front/Front.xcodeproj      # build & run with ⌘R
+```
 
 ---
 
 ## 🙋 My Role
 
-I worked on the **Backend squad**, helping build the **Vapor REST API** (users,
-appointments and roles with Fluent + PostgreSQL) that every platform client
-consumes. Beyond the code, the project was a deep dive into **working inside a large
-agile organization** — coordinating across squads, agreeing on API contracts, and
-integrating many independent frontends with a single backend.
+My work on Alinha evolved across the project, moving between squads:
+
+1. **Backend squad (start).** I focused mainly on the **Docker setup** — the
+   `Dockerfile` and `docker-compose` orchestrating the Vapor app with PostgreSQL —
+   and on building the **REST routes** (users & appointments endpoints with Fluent).
+2. **Frontend — macOS.** I then moved over to help the frontend team, building some
+   of the **macOS screens**.
+3. **Integration.** Finally, I worked on **wiring the frontend to the backend**,
+   integrating the API routes into the client.
+
+More than the code itself, it was a deep dive into **working inside a large agile
+organization** — coordinating across squads and shared API contracts.
 
 ---
 
