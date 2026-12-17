@@ -243,20 +243,17 @@ open Front/Front.xcodeproj      # build & run with ⌘R
 
 ## 🙋 My Role
 
-My work on Alinha moved across squads as the project evolved:
+My work on Alinha was on the client side, across the macOS and iOS apps:
 
-1. **Backend (start).** The initial backend team was **Enzo, Rafael, Pedro Tessaro
-   and João Vitor**. I focused mainly on the **Docker setup** — the `Dockerfile` and
-   `docker-compose` orchestrating the Vapor app with PostgreSQL — and on building the
-   **REST routes** (users & appointments endpoints with Fluent).
-2. **Frontend — macOS, then iOS.** When Enzo and Pedro Tessaro moved to the frontend
-   (and Carolina and Dayô joined the backend), I started on the **macOS** screens;
-   once those were done I jumped in to help on **iOS**.
-3. **Backend integration.** Finally I joined the frontend team responsible for
-   **integrating the clients with the backend** — which only came online after almost
-   all the screens were already built.
+1. **Interfaces — macOS and iOS.** I built screens for both platforms, splitting the
+   UI into **reusable components**. The code is organized in **MVVM** and written with
+   **object-oriented programming**, so the same components could be reused across
+   screens.
+2. **Backend integration.** I was in charge of **integrating the backend built by the
+   team into the screens**, connecting the apps to the API so they worked with real
+   data.
 
-More than the code itself, it was a deep dive into **working inside a large agile
+Beyond the code, the project taught me how to **work inside a large agile
 organization**, where people **rotated between tasks based on their affinity and
 strengths**, coordinating across squads and a shared API contract.
 
